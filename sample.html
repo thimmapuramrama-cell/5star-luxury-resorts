@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mrugavani Resort | 5-Star Forest Luxury Near Hyderabad</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet"  href="css/styles.css">
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg fixed-top px-lg-5">
+<div class="container-fluid">
+<span class="serif fs-4 gold" style="letter-spacing:3px">MRUGAVANI RESORT</span>
+<button class="navbar-toggler bg-warning" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav">
+<div class="ms-auto d-flex gap-4 align-items-center">
+<a class="nav-link active" href="#home">HOME</a><a class="nav-link" href="#rooms">ROOMS</a><a class="nav-link" href="#gallery">GALLERY</a><a class="nav-link" href="#contact">CONTACT</a>
+<button class="btn-gold btn-sm" onclick="openBook()">BOOK NOW</button>
+</div></div></div>
+</nav>
+
+<!-- HERO SLIDER DYNAMIC -->
+<section id="home" class="hero">
+<div id="heroSlides"></div>
+<div class="hero-overlay"></div>
+<div class="position-absolute top-50 start-50 translate-middle text-center w-100" style="z-index:2">
+<p class="gold" style="letter-spacing:5px;font-size:13px">5-STAR LUXURY • 20 MINS FROM HYDERABAD</p>
+<h1 class="serif display-2 fw-bold gold" id="heroTitle">MRUGAVANI RESORT</h1>
+<p class="text-white-50 mt-2">Where Forest Meets Luxury • Chilkur • Gandipet Lake</p>
+<button class="btn-gold mt-4" onclick="document.getElementById('rooms').scrollIntoView({behavior:'smooth'})">EXPLORE VILLAS</button>
+</div>
+</section>
+
+<!-- DYNAMIC BOOKING BAR -->
+<section class="booking-bar px-3">
+<div class="container card-lux p-4">
+<div class="row g-3 align-items-end">
+<div class="col-md-3"><label class="gold small">CHECK-IN</label><input type="date" id="cin" class="b-input"></div>
+<div class="col-md-3"><label class="gold small">CHECK-OUT</label><input type="date" id="cout" class="b-input"></div>
+<div class="col-md-3"><label class="gold small">GUESTS & ROOMS</label><select id="guests" class="b-input"><option>2 Adults, 1 Room</option><option>2 Adults, 2 Rooms</option><option>4 Adults, 2 Rooms</option><option>Family - 4 Adults, 1 Villa</option></select></div>
+<div class="col-md-3"><button class="btn-gold w-100 py-3" onclick="openBook()">CHECK AVAILABILITY</button></div>
+</div>
+</div>
+</section>
+
+<!-- ROOMS DYNAMIC -->
+<section id="rooms" class="py-5 mt-5">
+<div class="container">
+<div class="text-center mb-5"><p class="gold small" style="letter-spacing:4px">LUXURY COLLECTION</p><h2 class="serif display-5">Signature Villas & Rooms</h2></div>
+<div class="row g-4" id="roomsContainer"></div>
+</div>
+</section>
+
+<!-- GALLERY SLIDER -->
+<section id="gallery" class="py-4">
+<div class="container"><h3 class="serif mb-4"><span class="gold">Hyderabad</span> Escape Gallery</h3></div>
+<div id="gallerySlider" class="carousel slide" data-bs-ride="carousel"><div class="carousel-inner" id="galleryInner"></div>
+<button class="carousel-control-prev" data-bs-target="#gallerySlider" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+<button class="carousel-control-next" data-bs-target="#gallerySlider" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button></div>
+</section>
+
+<!-- CONTACT + FORM -->
+<section id="contact" class="py-5"><div class="container"><div class="row g-4">
+<div class="col-lg-6 card-lux p-4">
+<h4 class="serif gold">Book Your Forest Escape</h4>
+<form id="bookingForm" class="mt-4">
+<div class="row g-3"><div class="col-md-6"><input class="form-control" id="name" placeholder="Full Name*" required></div><div class="col-md-6"><input class="form-control" id="phone" placeholder="WhatsApp Number*" required></div>
+<div class="col-md-6"><input type="date" class="form-control" id="f_cin" required></div><div class="col-md-6"><input type="date" class="form-control" id="f_cout" required></div>
+<div class="col-md-6"><select class="form-control" id="f_room"><option>Presidential Villa - ₹25,000</option><option>Forest Pool Villa - ₹18,000</option><option>Lake View Suite - ₹12,000</option><option>Garden Deluxe - ₹8,500</option></select></div><div class="col-md-6"><select class="form-control" id="f_guest"><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>6+ Guests</option></select></div>
+<div class="col-12"><textarea class="form-control" id="msg" rows="3" placeholder="Special Requests..."></textarea></div>
+<div class="col-12"><button type="submit" class="btn-gold w-100 py-3">CONFIRM BOOKING ON WHATSAPP <i class="bi bi-whatsapp ms-2"></i></button></div></div>
+</form>
+</div>
+<div class="col-lg-6"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5!2d78.33!3d17.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i1024!3m1!1e0!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIxJzAwLjAiTiA3OMKwMTknNDguMCJF!5e0!3m2!1sen!2sin!4v1" width="100%" height="450" style="border:0;border-radius:16px" loading="lazy"></iframe>
+<p class="mt-3 text-white-50 small"><i class="bi bi-geo-alt gold"></i> Mrugavani National Park, Chilkur Road, 20 mins from Financial District, Hyderabad</p></div>
+</div></div></section>
+
+<footer class="py-4 text-center border-top border-dark"><p class="small text-secondary">© 2026 Mrugavani Resort • 5-Star Luxury Near Hyderabad • Designed for Rama Thimmapuram</p></footer>
+
+<script>
+// ===== DYNAMIC DATA =====
+const heroImages = [
+ "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600",
+ "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1600",
+ "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600"
+];
+const roomsData = [
+ {name:"Presidential Villa", price:25000, img:"https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800", desc:"Private Pool • Forest View • 2BHK • Butler Service", tag:"BEST SELLER"},
+ {name:"Forest Pool Villa", price:18000, img:"https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800", desc:"Infinity Pool • 180° Forest • Outdoor Shower", tag:"LUXURY"},
+ {name:"Lake View Suite", price:12000, img:"https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800", desc:"Gandipet Lake View • King Bed • Balcony", tag:"ROMANTIC"},
+ {name:"Garden Deluxe", price:8500, img:"https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800", desc:"Garden Access • Couple Friendly • 400 sqft", tag:"VALUE"}
+];
+const galleryImgs = [
+ "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600",
+ "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600",
+ "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600"
+];
+
+// Render Hero
+let hHTML=""; heroImages.forEach((img,i)=>{hHTML+=`<div class="hero-slide ${i==0?'active':''}" style="background-image:url('${img}')"></div>`}); document.getElementById('heroSlides').innerHTML=hHTML;
+let cur=0; setInterval(()=>{document.querySelectorAll('.hero-slide').forEach(s=>s.classList.remove('active')); cur=(cur+1)%heroImages.length; document.querySelectorAll('.hero-slide')[cur].classList.add('active')},4000);
+
+// Render Rooms
+document.getElementById('roomsContainer').innerHTML = roomsData.map(r=>`
+<div class="col-md-6 col-lg-3"><div class="card-lux h-100 overflow-hidden position-relative">
+<span class="price-tag">₹${r.price.toLocaleString('en-IN')}/Night</span>
+<img src="${r.img}" class="room-img w-100"><div class="p-3"><p class="gold small mb-1">${r.tag}</p><h5 class="serif">${r.name}</h5><p class="small text-white-50">${r.desc}</p><button class="btn-gold w-100 btn-sm mt-2" onclick="selectRoom('${r.name}',${r.price})">BOOK NOW</button></div></div></div>`).join('');
+
+// Render Gallery
+document.getElementById('galleryInner').innerHTML = galleryImgs.map((img,i)=>`<div class="carousel-item ${i==0?'active':''}"><img src="${img}" class="d-block w-100" style="height:500px;object-fit:cover;border-radius:16px"></div>`).join('');
+
+// Dates Dynamic
+const today=new Date(); const fmt=d=>d.toISOString().split('T')[0];
+document.getElementById('cin').value=fmt(today); document.getElementById('f_cin').value=fmt(today);
+let out=new Date(); out.setDate(today.getDate()+1); document.getElementById('cout').value=fmt(out); document.getElementById('f_cout').value=fmt(out);
+document.getElementById('cin').min=fmt(today); document.getElementById('cout').min=fmt(new Date(today.getTime()+86400000));
+document.getElementById('cin').addEventListener('change',e=>{let d=new Date(e.target.value); d.setDate(d.getDate()+1); document.getElementById('cout').min=fmt(d)})
+
+function selectRoom(name,price){document.getElementById('f_room').value=`${name} - ₹${price}`; document.getElementById('contact').scrollIntoView({behavior:'smooth'}); openBook()}
+function openBook(){document.getElementById('f_cin').value=document.getElementById('cin').value; document.getElementById('f_cout').value=document.getElementById('cout').value;}
+
+// Booking Form -> WhatsApp
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ let data={name:document.getElementById('name').value, phone:document.getElementById('phone').value, cin:document.getElementById('f_cin').value, cout:document.getElementById('f_cout').value, room:document.getElementById('f_room').value, guest:document.getElementById('f_guest').value, msg:document.getElementById('msg').value};
+ let text=`*NEW BOOKING - MRUGAVANI RESORT*%0A%0A*Name:* ${data.name}%0A*Phone:* ${data.phone}%0A*Check-in:* ${data.cin}%0A*Check-out:* ${data.cout}%0A*Room:* ${data.room}%0A*Guests:* ${data.guest}%0A*Request:* ${data.msg}`;
+ window.open(`https://wa.me/919573939909?text=${text}`,'_blank');
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
